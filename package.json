@@ -1,0 +1,1 @@
+{"name":"ecorce-atelier","private":true,"scripts":{"bundle":"esbuild src/viewer.js --bundle --minify --outfile=assets/js/viewer.js"},"dependencies":{"three":"0.177.0"},"devDependencies":{"esbuild":"0.28.2"}}

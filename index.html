@@ -1,0 +1,42 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ÉCORCE — Perfume House</title>
+<link rel=stylesheet href="assets/css/style.css"><link rel=stylesheet href="assets/css/hero.css"><link rel="stylesheet" href="assets/css/motion.css">
+<link rel="stylesheet" href="assets/css/house.css">
+<meta name="description" content="Explore Black Rose, Golden Amber and Pale Cedar from Écorce, a perfume house in Grasse.">
+<div id="opening" aria-hidden="true"><b>ÉCORCE</b><span>000</span></div><header>
+<div class="language" aria-label="English"><span>EN</span><i aria-hidden="true"></i></div>
+<a class="logo" href="#collection"><svg viewBox="0 0 40 34" width="33" height="27" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 32C-6 16 27 13 20 2C13 13 46 16 20 32ZM20 32C6 31 2 20 3 12Q20 16 20 32Q20 16 37 12C38 20 34 31 20 32Z"/></svg>ÉCORCE<small>Perfume House</small></a>
+<div class="tools"><button id="menuButton" aria-haspopup="dialog" aria-controls="navigation" aria-expanded="false" onclick="menu()">Menu</button>
+<button class="cartButton" aria-label="Shopping bag" onclick="bag()"><svg width="19" height="22" viewBox="0 0 25 26" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8H22L24 24H1ZM8 12V6a4.5 4.5 0 0 1 9 0V12"/></svg><span id=count>0</span></button></div></header>
+<main><div id="studio"><canvas aria-hidden="true"></canvas><div id=flacons></div></div>
+<div id=cover><section id=collection>
+<div class=intro><small>Collection No. 01</small><span>Three scents, <br>one signature.</span></div><div class=origin><small>Grasse, France</small></div>
+<svg id=seal viewBox="-500 -500 1000 1000" aria-hidden=true><defs><path id=arc d="M-396 0A396 396 0 1 1 396 0A396 396 0 1 1 -396 0"/></defs><g id="rim"><path id=edge fill="var(--tone)"/><path id=inner fill="none" stroke="currentColor" transform="scale(.977)"/></g><g fill="none" stroke="currentColor"><circle r="443"/><circle r="438"/><circle r="380"/><circle r="372" stroke-dasharray="2 5" stroke-width="6"/></g><g id="inscription" fill="#ffe3ad" font-family="Georgia,serif" font-size="21" letter-spacing="2.5" text-anchor="middle"><text><textPath href="#arc" startOffset="14.8%" textLength="210" lengthAdjust="spacingAndGlyphs">HOUSE OF ÉCORCE</textPath></text><text><textPath href="#arc" startOffset="35.2%" textLength="210" lengthAdjust="spacingAndGlyphs">GRASSE, FRANCE</textPath></text></g></svg>
+<div class=caption><small id="number"></small><h1 id=title aria-live=polite></h1><div id=accord></div></div><a class=discover href="#product">Scroll to discover</a>
+<button class=prev aria-label="Previous fragrance" onclick="shift(-1)">‹</button><button class=next aria-label="Next fragrance" onclick="shift(1)">›</button>
+</section></div>
+<section id=product><div class=scene><img class=plinth src="assets/images/editorial/plinth.webp" alt=""><div class=story><h2 id=big></h2><em id=poem></em><a href="#purchase">Shop fragrance</a></div><div id=portraits></div></div>
+<div class=details id=purchase><div><small>Pure perfume</small><h3 id=label></h3><p id=copy></p><div id=notes></div><div id=sizes></div><button class=buy onclick="add()">Add to bag <span id=price></span></button></div></div>
+</section>
+<section id=more><div class=row><h2>Other <em>scents</em></h2><div class=arrows><button aria-label="Previous perfumes" onclick="racks.others.move(-1)">‹</button><button aria-label="Next perfumes" onclick="racks.others.move(1)">›</button></div></div><div id=others class=rack></div><div class=curved></div><a href="#collection">View the collection</a></section>
+<section id=journey><div class=stage><div class=ripples><i></i><i></i><i></i></div><div id=cloud></div><h3 id=motto></h3><div class=meter><small id=movement></small><progress max="1" value="0"></progress><output id=percent>000</output></div></div></section>
+<section id=signature><div class=composition><h2>Three movements,<br><em>one signature.</em></h2><div class=wheel><svg viewBox="-200 -200 400 400" aria-hidden="true"><defs><path id=ring d="M-180 0A180 180 0 1 1 180 0A180 180 0 1 1 -180 0"/></defs><text fill="currentColor" font-size="14" letter-spacing="4"><textPath href="#ring" textLength="1128">ÉCORCE • PERFUME HOUSE • GRASSE • PURE PERFUME • ÉCORCE • PERFUME HOUSE • GRASSE • PURE PERFUME • </textPath></text></svg></div><div id=orbit></div><div id=pyramid></div></div></section>
+<section id=gallery><div class=row><h2>Worn <em>& wanted</em></h2><div id=filters></div></div><div id=rail class=rack></div><div class=curved></div><div class=arrows><button aria-label="Previous images" onclick="racks.rail.move(-1)">‹</button><button aria-label="Next images" onclick="racks.rail.move(1)">›</button></div></section>
+<section id=maison><div class=film><div id=strip>
+<figure><img src="assets/images/editorial/gardens.webp" alt="Hillside in Grasse"><figcaption>Grasse, France</figcaption></figure>
+<figure class=still><img class=editorialBottle alt=""><figcaption>Pure perfume</figcaption></figure>
+<figure><img src="assets/images/editorial/cedarwood.webp" alt="Cedarwood shavings"><figcaption>Raw materials</figcaption></figure>
+<figure class=glow><em id=mantra></em></figure>
+<figure class=pedestal><em id=edition></em><img class=editorialBottle alt=""><figcaption>House of Écorce</figcaption></figure>
+<figure><img src="assets/images/editorial/grasse.webp" alt="A sunlit arch overlooking Grasse"><figcaption>Our studio</figcaption></figure>
+<figure class=closeup><img src="assets/images/editorial/mist.webp" alt="Perfume on the skin"><h2>Wear it<br><em>close.</em></h2></figure>
+</div></div></section>
+</main><footer><div class=consult><h2>Let us compose<br><em>your</em> signature.</h2><button class=quiz onclick="consult()">Find my scent</button></div>
+<div class=footlinks><a class=word href="#collection">ÉCORCE</a><nav><a href="#collection">Collection</a><a href="#product">Fragrance</a><a href="#journey">Scent journey</a></nav><nav><a href="#signature">The notes</a><a href="#gallery">Gallery</a><a href="#maison">Our studio</a></nav><nav><button onclick="consult()">Find my scent</button><button onclick="bag()">Shopping bag</button><a href="#collection">Back to top</a></nav></div>
+<strong>ÉCORCE</strong><em>Perfume House</em><small>© Écorce 2026 · Concept store</small></footer>
+<dialog><button class=close aria-label="Close" onclick="this.parentNode.close()">×</button><div id=panel></div></dialog>
+<dialog id="navigation" aria-label="Main menu">
+<div class="navTop"><a href="#collection">ÉCORCE</a><button onclick="dismiss()" autofocus>Close <span aria-hidden="true">×</span></button></div>
+<div class="menuBody"><nav id="links" aria-label="Explore"></nav><aside aria-hidden="true"><img id="preview" alt=""><em id="previewName"></em></aside></div>
+<div class="navFoot"><button onclick="dismiss(consult)">Find my scent ↗</button><button onclick="dismiss(bag)">Shopping bag ↗</button></div>
+</dialog>
+<script src="assets/js/app.js"></script><script defer src="assets/js/viewer.js"></script></html>
